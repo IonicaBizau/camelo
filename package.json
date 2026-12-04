@@ -1,6 +1,6 @@
 {
   "name": "camelo",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Convert a string into camel case style by providing the separators.",
   "main": "lib/index.js",
   "type": "module",
